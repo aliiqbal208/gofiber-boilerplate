@@ -2,3 +2,5 @@
 .docker_build/
 *.exe
 /data
+config.bat
+node_modules
